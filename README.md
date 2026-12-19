@@ -2,23 +2,6 @@
 
 Экспериментальный патч прошивки.
 
-## Готовые файлы
-
-- `reverse/software_crypto/dist/T48_V9_Flasher.exe` — прошивальщик для установки V9 или возврата оригинальной прошивки.
-- `reverse/software_crypto/dist/README_RU.txt` — инструкция по использованию.
-- `reverse/software_crypto/output/` — контейнер DAT, декодированный образ BIN и отчёт о проверках.
-- `reverse/software_crypto/T48_V9_article.md` и `.txt` — статья об исследовании и создании патча.
-
-## Сборка
-
-Потребуются Windows, Python 3.11, PyInstaller и Capstone. Выполните команды из корня этого комплекта:
-
-```powershell
-python -m pip install pyinstaller capstone
-python -X utf8 reverse/software_crypto/build_v9.py
-python -X utf8 reverse/software_crypto/build_flasher.py
-```
-
 В комплекте сохранена исходная структура каталогов и включён подготовленный модуль установки. Команды сборки создают файлы и не устанавливают прошивку на устройство.
 
 ## Возможности и ограничения
